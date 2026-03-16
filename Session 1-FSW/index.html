@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My first html page</title>
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      /* h2{
+        color: red;
+      } */
+      /* 
+        selector{
+          property: value;
+        }
+      */
+    </style>
+  </head>
+  <body>
+    <!-- 
+      inline style (in the opening tag)
+      internal style (inside the head in the html file)
+      external style (a css file and we reference it inside our html) (best practice)
+    -->
+
+    <!-- 
+    priorities: 
+    1- inline style
+    2- internal style
+    3- external style
+    if we use !important in the css it's priority will become higher
+    -->
+
+    <!-- 
+    we can use:
+    id (unique)
+    class
+    -->
+    <header>
+      <!-- inline style -->
+      <!-- red -->
+      <h1 class="title" id="first">Hello world!!</h1>
+      <!-- blue -->
+      <h1 class="title" id="second">Welcome</h1>
+      <h2 class="title" id="third">Welcome to my website</h2>
+      <h3>Enjoy viewing out website</h3>
+      <p>This is a paragraph of text...</p>
+      <h4>Have a great day!</h4>
+      <h5>Thank you for visiting</h5>
+      <h6>Goodbye</h6>
+    </header>
+
+    <main>
+      <ul>
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+      </ul>
+
+      <ol>
+        <li>First Item</li>
+        <li>Second Item</li>
+        <li>Third Item</li>
+      </ol>
+      <!-- visual  -->
+      <i>This text is italic</i> <br />
+      <b>This Text is bold</b> <br />
+
+      <em>This text is also italic</em> <br />
+      <strong>This is text is also bold</strong> <br />
+
+      <!-- horizontal rule -->
+      <hr />
+
+      <img
+        src="images/Nature.jfif"
+        alt="Nature Image"
+        width="500"
+        height="400"
+      />
+
+      <br />
+
+      <a class="google" href="https://www.google.com">Visit Google</a>
+
+      <br />
+
+      <a class="newtab" href="https://www.google.com" target="_blank"
+        >Visit Google in another Tab</a
+      >
+
+      <br />
+
+      <form>
+        <label for="name">Username: </label>
+        <input type="text" id="name" name="username" />
+        <br />
+        <label for="password">Password: </label>
+        <input type="password" id="password" name="password" />
+        <br />
+        <label for="date">Date: </label>
+        <input type="date" id="date" name="date" />
+        <br />
+        <label for="age">Age: </label>
+        <input type="number" id="age" name="age" />
+        <label for="country">Country:</label>
+        <select name="country" id="country">
+          <option value="">Select a country</option>
+          <option value="lb">Lebanon</option>
+          <option value="fr">France</option>
+          <option value="us">USA</option>
+        </select>
+        <br />
+        <button type="submit">submit</button>
+      </form>
+
+      <table border="1">
+        <caption>
+          User Info Table
+        </caption>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>City</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Alice</td>
+            <td>30</td>
+            <td>New York</td>
+          </tr>
+          <tr>
+            <td>Bob</td>
+            <td>25</td>
+            <td>Los Angeles</td>
+          </tr>
+          <tr>
+            <td>Charlie</td>
+            <td>35</td>
+            <td>Chicago</td>
+          </tr>
+        </tbody>
+      </table>
+      <div>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur!
+        </p>
+      </div>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 My First Website</p>
+    </footer>
+  </body>
+</html>
+
+<!-- Exercise 1
+ tasks:
+ 1-change the title of the page 
+ 2-changel all headings(h1->h6) to a meaningful text
+ 3- add 2 new iteams in the unordered list
+ 4- add 2 new items in the ordered list
+ 5- change the google link to another link
+ 6-replace the image with a different image (nature image)-->
+
+<!-- ex 2
+  Tasks:
+  1-Transform this page into a personal Profile page similar to a cv page
+  ex:h1 ur name
+    h2 A short description
+    About me Paragraph
+    Modify unordered list to become a hobbies list
+    Modify ordered list to become a goal list
+
+    Profile Image
+   -->

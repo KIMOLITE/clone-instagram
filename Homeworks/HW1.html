@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PixelPulse GO</title>
+
+    <style>
+      body {
+        background-color: #111111;
+        color: white;
+        font-family: Arial;
+      }
+
+      h1 {
+        color: yellow;
+      }
+
+      h2 {
+        color: yellow;
+      }
+
+      table {
+        border-collapse: collapse;
+        width: 500px;
+      }
+
+      th {
+        background-color: yellow;
+        color: black;
+        padding: 8px;
+        text-align: left;
+      }
+
+      td {
+        border: 1px solid gray;
+        padding: 8px;
+      }
+    </style>
+  </head>
+
+  <header>
+    <h1>PixelPulse GO</h1>
+    <p>Retro Soul. Modern Power.</p>
+    <p>Price: <b>$89.99</b> &nbsp; <del>$119.99</del></p>
+  </header>
+  <body>
+    <main>
+      <hr />
+
+      <!-- ABOUT -->
+      <h2>About</h2>
+      <p>
+        The PixelPulse GO is a handheld gaming console that lets you play over
+        10,000 retro and modern games. It fits in your pocket and supports games
+        from NES, SNES, Game Boy, Sega Genesis, PlayStation 1, and more.
+      </p>
+
+      <!-- IMAGE -->
+      <h2>Product Image</h2>
+      <img
+        src="images/TrimUi_Brick_04_1024x.webp"
+        alt="PixelPulse GO Console"
+        width="300"
+      />
+
+      <hr />
+
+      <!-- SPECS TABLE -->
+      <h2>Technical Specs</h2>
+
+      <table>
+        <tr>
+          <th>Feature</th>
+          <th>Details</th>
+        </tr>
+        <tr>
+          <td>Screen</td>
+          <td>3.5 inch, 60fps</td>
+        </tr>
+        <tr>
+          <td>Battery</td>
+          <td>Up to 8 hours</td>
+        </tr>
+        <tr>
+          <td>Storage</td>
+          <td>64 GB + MicroSD slot</td>
+        </tr>
+        <tr>
+          <td>Charging</td>
+          <td>USB-C</td>
+        </tr>
+        <tr>
+          <td>Audio</td>
+          <td>Speakers + headphone jack</td>
+        </tr>
+        <tr>
+          <td>Colors</td>
+          <td>Black, White, Yellow</td>
+        </tr>
+      </table>
+
+      <hr />
+
+      <!-- GAMES LIST -->
+      <h2>Famous Preloaded Games</h2>
+
+      <ul>
+        <li>Super Mario Bros. (NES, 1985)</li>
+        <li>The Legend of Zelda (NES, 1986)</li>
+        <li>Tetris (Game Boy, 1989)</li>
+        <li>Sonic the Hedgehog (Sega Genesis, 1991)</li>
+        <li>Donkey Kong Country (SNES, 1994)</li>
+        <li>Pac-Man (Arcade, 1980)</li>
+        <li>Final Fantasy VII (PS1, 1997)</li>
+        <li>Pokemon FireRed (GBA, 2001)</li>
+        <li>Stardew Valley (Indie, 2016)</li>
+      </ul>
+
+      <hr />
+
+      <!-- ORDER FORM -->
+      <h2>Order Now</h2>
+      <p>Fill out the form below to place your order.</p>
+
+      <form>
+        <label>Name:</label><br />
+        <input
+          type="text"
+          name="name"
+          placeholder="Your full name"
+        /><br /><br />
+
+        <label>Email:</label><br />
+        <input
+          type="email"
+          name="email"
+          placeholder="your@email.com"
+        /><br /><br />
+
+        <label>Quantity:</label><br />
+        <input
+          type="number"
+          name="qty"
+          value="1"
+          min="1"
+          max="10"
+        /><br /><br />
+
+        <label>Shipping Address:</label><br />
+        <textarea
+          name="address"
+          rows="4"
+          cols="40"
+          placeholder="Street, City, Country, ZIP"
+        ></textarea
+        ><br /><br />
+
+        <input type="submit" value="Place Order" />
+      </form>
+    </main>
+  </body>
+
+  <footer>
+    <hr />
+    <p>&copy; 2026 PixelPulse Inc. All rights reserved.</p>
+  </footer>
+</html>

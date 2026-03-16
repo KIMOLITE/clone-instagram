@@ -1,0 +1,16 @@
+/* 
+selector{
+    property: value;
+} */
+
+h3{
+    color: brown;
+}
+
+.title{
+    color: red;
+}
+
+#first{
+    color: blue;
+}

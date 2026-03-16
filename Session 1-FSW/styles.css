@@ -1,0 +1,135 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* padding is the space between the element with the border
+margin is the space between the element and other elements or outside the border
+*/
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #d5d4df;
+    padding: 20px;
+    line-height: 1.5;
+}
+
+/* better to use classes like .title */
+h1,h2,h3,h4,h5{
+    color: red;
+}
+
+h6{
+    font-size: 150px;
+}
+
+h1{
+    text-align: center;
+    color: blue;
+}
+
+#second{
+    text-align: end;
+    color:green;
+}
+
+#third{
+    /* horizontal vertical 
+        margin: 5px 10px; 5px top and bottom, 10px left and right
+    */
+    /* margin:10px 0 0 0; the same as below*/
+    margin-top: 10px;
+    padding: 5px;
+    border: 1px dashed #1c1a1a;
+}
+
+ul, ol{
+    margin: 20px;
+    padding : 20px;
+    border : 1px solid #620c0c;
+    list-style-type:square;
+}
+
+i, b{
+    color: blue;
+}
+
+strong , em{
+    color: red;
+}
+
+hr{
+    border: none;
+    border: 3px dashed #1c1a1a;
+    margin: 20px auto; /*it becomes centered in left and right*/
+    width: 600px;
+}
+
+img{
+    margin: 20px 15px;
+    width: 600px;
+    height: 400px;
+    border-radius: 20px;
+}
+
+a{
+    color: #310ebb;
+    text-decoration: none; /* to remove the underline */
+    font-size: 20px;
+}
+
+.google{
+    color: #310ebb;
+    text-decoration: none; /* to remove the underline */
+    font-size: 20px;
+}
+
+.newtab{
+    text-decoration: none;
+    color: red;
+}
+
+form{
+    margin: 25px, 10px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+input{
+    width: 100%;
+    padding: 5px;
+    border: 1px solid #dddddd;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    margin-top: 3px;
+}
+
+button{
+    cursor: pointer; /* to change the cursor to a pointer when hovering over the button */
+    padding: 10px;
+    border-radius: 10px;
+    background-color: blue;
+    color: white;
+}
+
+button:hover{
+    background-color: red;
+}
+
+table{
+    margin-top:20px;
+    width: 100%;
+    border-collapse: collapse; /* to remove the space between the cells */
+    background-color: white;
+}
+
+th, td{
+    padding: 10px;
+    text-align: left;
+}
+
+th{
+    background-color: grey;
+}
